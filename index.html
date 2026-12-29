@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cozy Night Room</title>
+<style>
+  body{margin:0;overflow:hidden;background:#000;font:14px system-ui,sans-serif;color:#fff}
+  #start{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#14213dcc;cursor:pointer}
+  #cross{position:fixed;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#fff;transition:.15s}
+  #cross.on{transform:scale(2.5);background:#e0a030}
+  #hint{position:fixed;bottom:20px;width:100%;text-align:center;text-shadow:0 1px 3px #000}
+</style>
+</head>
+<body>
+<div id="cross"></div><div id="hint"></div>
+<div id="start"><h1>Cozy Night Room</h1><p>Click to enter</p>
+<p>WASD move · Shift run · C crouch · Space jump · Mouse look · Scroll zoom<br>Click or E on a switch or the desk lamp · Esc to leave</p></div>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>
